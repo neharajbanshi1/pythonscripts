@@ -1,0 +1,28 @@
+
+============================================================
+           WEEKLY SALES REPORT
+============================================================
+Report Generated: 2026-02-28 13:13:52
+Week Period: 2025-03-01 to 2025-03-08
+
+KEY METRICS:
+-----------
+Total Revenue:        NPR 36,412.00
+Total Orders:         32
+Average Order Value:  NPR 1,137.88
+
+TOP 5 PRODUCTS BY REVENUE:
+-------------------------
+1. The Essential Planner          NPR  11,600.00
+2. 365 Days of You                NPR  10,600.00
+3. Budget Planner                 NPR   8,398.00
+4. Weekly Schedule                NPR   2,798.00
+5. 3 Years Monthly Planner        NPR   2,560.00
+
+TOP 3 CUSTOMER LOCATIONS:
+------------------------
+1. Kathmandu            NPR  17,727.00
+2. Nepalgunj            NPR   3,200.00
+3. Lalitpur             NPR   2,979.00
+
+============================================================
